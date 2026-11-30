@@ -22,16 +22,19 @@
    
     <!-- Header -->
     <header class="header">
-           <nav class="main-nav">
-      <img src="#" aria-label="site-icon">
-      <a href="#">Hem</a>
-      <a href="#">Evenemang</a>     
-      <a href="#">Kategorier</a>
-      <a href="#">Om oss</a>
-      <a href="#">Kontakt</a>
-        <input type="text" placeholder="Sök">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">    <circle cx="11" cy="11" r="8"></circle>  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>    </svg>
-       <a href="#" class="account-button"> Skapa konto</a>
+           <nav class="main__nav">
+             <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"aria-hidden="true"> <path d="M12 2c-.4 2.3-1.8 3.7-4.1 4.1C10.2 6.5 11.6 7.9 12 10.2c.4-2.3 1.8-3.7 4.1-4.1-2.3-.4-3.7-1.8-4.1-4.1zM6 10c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3zm12 2c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3z" /> </svg>
+                <a href="index.html">Evently</a>
+                <div class="">
+                <a href="#">Hem</a>
+                     <a href="#">Evenemang</a>     
+                        <a href="#">Kategorier</a>
+                     <a href="#">Om oss</a>
+                <a href="#">Kontakt</a>
+                </div>
+             <input type="text" placeholder="Sök">
+         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">    <circle cx="11" cy="11" r="8"></circle>  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>    </svg>
+       <a href="#" class="account__button"> Skapa konto</a>
     </nav>
     
     </header>
@@ -39,28 +42,45 @@
 
     <!-- Main content -->
     <main>
-      Upptäck. Upplev. Minns. 
+        <section  class="main__content">
+      <p>Upptäck. Upplev. Minns.</p> 
 
-        Hitta lokala evenemang du kommer älska
+        <h1>Hitta lokala evenemang du kommer älska</h1>
 
-        Från konserter och marknader till workshops och familjeaktiviteter. Upptäck vad som händer nära dig.
+        <p>Från konserter och marknader till workshops och familjeaktiviteter. Upptäck vad som händer nära dig.</p>
 
-        Utforska evenemang
-        Se helgens tips
+        <a href="#">Utforska evenemang</a>    
+        
+        <a href="#">Se helgens tips</a>
+        </section>
+        <section class="event__category">
+       <h2> Hitta rätt evenemang </h2>
+            <article class="event__category">
+             <label for="cat_search">Sökord</label>
+             <input type="text" id="cat_search" placeholder="Sök på t.ex. Konsert, yoga...">
 
-        Hitta rätt evenemang
+             <label for="category">Kategori</label>
+                <select id="category" name="category">
+                     <option value="#">Alla kategorier</option>
+                     <option value="#">Konsert</option>
+                     <option value="#">Marknad</option>
+                     <option value="#">Workshop</option>
+                     <option value="#">Familj</option>
+                     <option value="#">Öl & Vin provning</option>
+                     <option value="#">Sport / Hälsa</option>
+                     <option value="#">Vandring</option>
+                     <option value="#">Glamping</option>
+                     <option value="#">Aktiviteter</option>
+                </select>   
+            
+            <label for="date">Datum</label>
+            <input type="date" id="date">
 
-        Sökord
-        Kategori
-        Alla kategorier
-        Konsert
-        Marknad
-        Workshop
-        Familj
-        Sport / Hälsa
-        Datum
-        Sök evenemang
-
+            <button>Sök evenemang</button>
+      
+        </article>
+            </section>
+            <section class="event__cards">
         Populära evenemang
         Se alla evenemang
 
@@ -95,7 +115,8 @@
         3 juni
         Vasateatern, Göteborg
 
-
+        </section>
+        <section class="info__bar">        
         Gratis & prisvärt
         Hitta massor av evenemang som är gratis eller snälla mot plånboken.
 
@@ -105,15 +126,17 @@
 
         Nära dig
         Upptäck evenemang i ditt område och stöd lokala arrangörer.
+        </section>
     </main>
 
     <!-- Footer -->
     <footer>
+        <section class="social">
         Evently
         Evently samlar lokala evenemang så att du enkelt kan upptäcka, planera och dela upplevelser som berikar din
         vardag.
-
-
+        </section>
+        <section class="footer__content">
         Utforska
         Alla evenemang
         Kategorier
@@ -131,6 +154,7 @@
         031-123 45 67
         Stora Badhusgatan 18
         411 21 Göteborg
+        </section>
     </footer>
 
 </body>
