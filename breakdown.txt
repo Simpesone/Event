@@ -1,0 +1,16 @@
+!EXTRA!
+-like knappen gör t.ex röd vid nedtryckt (grid över bild av en button)
+-dark/light mode
+
+!TIPS!
+Använd inte för många mått, sätt dina variabler från start/inte för många 
+licens > create file > MIT licence > commit
+
+ToDo!
+
+Ska funka med
+Desktop - 
+Tablet - 
+Phone - 
+
+Start, vad ser jag?
