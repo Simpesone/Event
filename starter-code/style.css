@@ -35,9 +35,9 @@
 
     /* Spacing */
     --size-xs: 0.25rem;
-    --size-s:0.5rem;
+    --size-s:1rem;
     --size-m:2rem;
-    --size-l:8rem;
+    --size-l:4rem;
     
 }
 
@@ -171,8 +171,34 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 }
 .main__nav{
 display: flex;
-
-
-
+width: auto;
+align-items: center;
+justify-content: center;
+font-style: var(--font-poppins);
+font-weight: 500;
+svg:nth-child(5){
+    color: var(--purple-600);
 
 }
+
+a{
+    font-weight: 650;
+    color: var(--gray-600);
+}
+.nav-links{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1rem;
+padding-inline: 10rem;
+margin: var(--size-s);
+
+}
+a:nth-child(1){
+    color: var(--purple-600);
+}
+
+h1{
+    font-size: var(--size-m);
+}
+}
+
