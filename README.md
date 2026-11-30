@@ -1,4 +1,4 @@
-# 📅 Schema Vecka 5: HTML/CSS
+
 License & Attribution
 Code: My original contributions are licensed under the MIT License.
 Design & Educational Materials: This project is based on an educational exercise by Lexicon. Designs, instructions, starter code, and assets owned by Lexicon are © Lexicon. All rights reserved. These materials are not covered by my chosen license.
