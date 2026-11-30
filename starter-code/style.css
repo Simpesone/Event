@@ -34,16 +34,22 @@
     --blue-800: oklch(45% 0.20 260);
 
     /* Spacing */
-    --spacing: 0.25rem;
+    --size-xs: 0.25rem;
+    --size-s:0.5rem;
+    --size-m:2rem;
+    --size-l:8rem;
+    
 }
 
 
 
 /* ==========================================
-    Basic reset & typography
+     reset & typography
    ========================================== */
 
-* {
+*,
+*::before,
+*::after {
     margin: 0;
     padding: 0;
     font: inherit;
