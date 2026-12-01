@@ -1,3 +1,12 @@
+
+använt mig väldigt mycket av följande för att styla och hitta liknande 
+"problem/styling" för att kunna applicera det i denna kod
+"w3school"
+"stackoverflow"
+"MDNWebDocs"
+"Coding2go" (för bento)
+"pannkaksprojektet" (för cards, snodde kod delen rakt över och döpte om för att styra till denna sidan)
+
 Måndag:
 
 Hur jag attackera projektet?
@@ -34,7 +43,8 @@ och översatte dom till min sida
 samt åtgärdade tag-color då jag använde färg som ej fanns i biblioteket
 
 recap tisdag: inga större problem tycker att det gick bra mer än att jag fastna lite från och till på smågrejer
+skriva todo för onsdagen i microsoft TO DO följande task inför onsdag(konto texten fix, skapa border och skugga till cards,
+sätt cards margin-block-start till 0, skapa usp banner, skapa footer, fixa media querys)
 
 Onsdag: fokus ligger på att göra klart cards sectionen sedan röra mig vidare till
 "usp-banner" samt footern
-
