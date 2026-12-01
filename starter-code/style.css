@@ -215,16 +215,15 @@ h1{
 }
 }
 
-.Tag{
-.green{}
-.red{}
-.purple{}
-.pink{}
-.yellow{}
-.blue{color: var(--blue-800); background-color: var(--blue-100);}
-
-font-size: var(--size-xs);
+.Tag{font-size: var(--size-xs);
 font-weight: 500;
 
-padding: var(--size-xs);
-}
+padding: var(--size-xs);}
+.green{color: var(--green-800); background-color: var(--green-100)}
+.red{color: var(--red-800); background-color: var(--red-100)}
+.purple{color: var(--purple-800); background-color: var(--purple-100)}
+.pink{color: var(--pink-800); background-color: var(--pink-100)}
+.orange{color: var(--orange-800); background-color: var(--orange-100)}
+.blue{color: var(--blue-800); background-color: var(--blue-100);}
+
+
