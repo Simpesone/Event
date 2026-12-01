@@ -19,7 +19,7 @@
 </head>
 
 <body>
-   <div class="wrapper">    <!-- Header -->
+      <!-- Header -->
     <header class="header">
            <nav class="main__nav">
              <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"aria-hidden="true"> <path d="M12 2c-.4 2.3-1.8 3.7-4.1 4.1C10.2 6.5 11.6 7.9 12 10.2c.4-2.3 1.8-3.7 4.1-4.1-2.3-.4-3.7-1.8-4.1-4.1zM6 10c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3zm12 2c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3z" /> </svg>
@@ -32,8 +32,8 @@
                 <a href="#">Kontakt</a>
                 </div>
              <input type="text" placeholder="">
-         <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">    <circle cx="11" cy="11" r="8"></circle>  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>    </svg>
-       <a href="#"> Skapa konto</a>
+          <button type="submit" ><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">    <circle cx="11" cy="11" r="8"></circle>  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>    </svg>
+       </button><a href="#"> Skapa konto</a>
     </nav>
     
     </header>
@@ -64,72 +64,89 @@
 
 
         <section class="event__banner">
-       <h2> Hitta rätt evenemang </h2>
-            <article class="event__banner">
-             <label for="cat_search">Sökord</label>
-             <input type="text" id="cat_search" placeholder="Sök på t.ex. Konsert, yoga...">
+            <div class="event__banner__container">
+                <h3> Hitta rätt evenemang </h3> <br>
+            <form class="event__form">
+                <article class="form__section">
+                    <label for="cat_search">Sökord</label>
+                    <input type="text" id="cat_search" placeholder="Sök på t.ex. Konsert, yoga...">
+                </article>    
 
-             <label for="category">Kategori</label>
-                <select id="category" name="category">
-                     <option value="#">Alla kategorier</option>
-                     <option value="#">Konsert</option>
-                     <option value="#">Marknad</option>
-                     <option value="#">Workshop</option>
-                     <option value="#">Familj</option>
-                     <option value="#">Öl & Vin provning</option>
-                     <option value="#">Sport / Hälsa</option>
-                     <option value="#">Vandring</option>
-                     <option value="#">Glamping</option>
-                     <option value="#">Aktiviteter</option>
-                </select>   
-            
-            <label for="date">Datum</label>
-            <input type="date" id="date">
+                <article class="form__section">    
+                  <label for="category">Kategori</label>
+                    <select id="category" name="category">
+                         <option value="#">Alla kategorier</option>
+                         <option value="#">Konsert</option>
+                         <option value="#">Marknad</option>
+                        <option value="#">Workshop</option>
+                         <option value="#">Familj</option>
+                         <option value="#">Öl & Vin provning</option>
+                         <option value="#">Sport / Hälsa</option>
+                         <option value="#">Vandring</option>
+                         <option value="#">Glamping</option>
+                         <option value="#">Hantverk</option>
+                         <option value="#">Matlagning</option>
+                      <option value="#">Aktiviteter</option>
+                    </select>   
+                </article>
 
-            <button>Sök evenemang</button>
-      
-        </article>
+                <article class="form__section">
+                    <label for="date">Datum</label>
+                    <input type="date" id="date">
+                </article>
+            <button type="submit" class="event__button">Sök evenemang</button>
+             
+           </form> 
+        </div>
             </section>
             <section class="event__cards">
         Populära evenemang
         Se alla evenemang
 
-         <a href="Recept-1.html"><img class="cards__image imgs" src="https://picsum.photos/id/284/300/300"><p class="tag orange">Hantverk</p>
-         <p>24 maj</p>
+         <a href="Recept-1.html"><img class="cards__image imgs" src="https://picsum.photos/id/284/300/300">
+            <p class="tag orange">Hantverk</p>
+         <p>28 aug</p>
          <figcaption class="cards__text">Hantverkslektion med Erik
          <p>Glanshammar, Örebro</p></figcaption>
          </a>
       
+         <a href="Recept-1.html"><img class="cards__image imgs" src="https://picsum.photos/id/292/300/300">
+            <p class="tag green">Matlagning</p>
+         <p>11 mar</p>
+         <figcaption class="cards__text">Matlagningskurs med mat Tina
+         <p>Björnekulla, Helsingborg</p></figcaption>
+         </a>
+        
+         <a href="Recept-1.html"><img class="cards__image imgs" src="https://picsum.photos/id/334/300/300">
+            <p class="tag purple">Konsert</p>
+         <p>24 maj</p>
+         <figcaption class="cards__text">Fabrizio, countrynight
+         <p>Hummlehagen, Tjögsta</p></figcaption>
+         </a>
 
-        Vårmarknad i Slottsskogen
-        Marknad
-        25 maj
-        Slottsskogen, Göteborg
+         <a href="Recept-1.html"><img class="cards__image imgs" src="https://picsum.photos/id/380/300/300">
+            <p class="tag blue">upplevelse</p><p class="tag green">Öl & vin</p>
+         <p>9 apr</p>
+         <figcaption class="cards__text">Skärgårdskväll med Lisa
+         <p>Malmön, Sotenäs</p></figcaption>
+         </a>
 
-        Keramikkurs för nybörjare
-        Workshop
-        27 maj
-        Studio Lera, Göteborg
+         <a href="Recept-1.html"><img class="cards__image imgs" src="https://picsum.photos/id/351/300/300">
+            <p class="tag blue">upplevelse</p>
+         <p>23 Jul</p>
+         <figcaption class="cards__text">Krögar runda med Karl-Jan
+         <p>Örebro, Örebro</p></figcaption>
+         </a>
 
-        Barnteater: Den lilla sjöjungfrun
-        Familj
-        31 maj
-        Folkteatern, Göteborg
-
-        Morgonlöpning & frukost
-        Sport
-        1 juni
-        Slottsskogen, Göteborg
-
-
-        Jazzkväll på Vasateatern
-        Konsert
-        3 juni
-        Vasateatern, Göteborg
-
+         <a href="Recept-1.html"><img class="cards__image imgs" src="https://picsum.photos/id/361/300/300">
+            <p class="tag pink">Vandring</p>
+         <p>15 Jun - 20 Jun</p>
+         <figcaption class="cards__text">Vandring i kungsleden med guide 
+         <p>Abisko–Nikkaluokta</p></figcaption>
+         </a>
+        
         </section>
-        </div>
-
+       
         <section class="info__bar">        
         Gratis & prisvärt
         Hitta massor av evenemang som är gratis eller snälla mot plånboken.

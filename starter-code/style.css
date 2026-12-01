@@ -32,6 +32,11 @@
     --pink-800: oklch(48.55% 0.2038 350.7);
     --blue-100: oklch(92.8% 0.05 250);
     --blue-800: oklch(45% 0.20 260);
+    --red-100: oklch(73.96% 0.07484 18.944);
+    --red-800: oklch(51.953% 0.20671 26.423);
+
+    
+
 
     /* Spacing */
     --size-xs: 0.5rem;
@@ -75,6 +80,7 @@ img {
 a {
     text-decoration: none;
     color: inherit;
+    min-height:42px ;
 }
 
 ul {
@@ -180,14 +186,27 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 }
 .main__nav{
 display: flex;
-
-align-items: center;
+align-items: baseline;
 justify-self: center;
 font-style: var(--font-poppins);
 font-weight: 500;
-svg:nth-child(5){
+button{
     color: var(--purple-600);
+    align-self: center;
+    background-color: #ffffff;
+    border: none;
+}
+button:hover{
+color: var(--purple-800);
+cursor: pointer;
+}
+input{
+    padding: var(--size-xs);
+    justify-self: baseline;
+}
 
+a:nth-child(1)/*hem*/{
+    color: var(--purple-600);
 }
  a:nth-child(6)/*skapa konto*/{
     background-color: var(--purple-600);
@@ -198,6 +217,10 @@ svg:nth-child(5){
     display: flex;
     justify-self: end;
 }  
+a:nth-child(6):hover{
+    background-color: var(--purple-800);
+    border: 1px solid var(--purple-600);
+}
 }
 a{
     font-weight: 650;
@@ -211,11 +234,11 @@ a{
    padding-top: var(--size-xs);
 margin: var(--size-s);
 
+gap: var(--size-s);
+
 
 }
-a:nth-child(1)/*hem*/{
-    color: var(--purple-600);
-}
+
 input{
     border: 0px;
 
@@ -237,7 +260,7 @@ h1{
         text-transform: uppercase;
      max-width: 21ch;
     }
-        .green{color: var(--green-800); background-color: var(--green-100); border-radius: var(--size-border)}
+        .green{color: var(--emerald-800); background-color: var(--emerald-100); border-radius: var(--size-border)}
         .red{color: var(--red-800); background-color: var(--red-100); border-radius: var(--size-border)}
         .purple{color: var(--purple-800); background-color: var(--purple-100); border-radius: var(--size-border)}
         .pink{color: var(--pink-800); background-color: var(--pink-100); border-radius: var(--size-border)}
@@ -266,11 +289,22 @@ a{
     padding-inline: var(--size-m);
     margin: 0;
     margin-inline-end: 1rem;
-}
+} 
+    a:hover{
+    background-color: var(--purple-800);
+    border: 1px solid var(--purple-600);
+     color: #ffffff;
+    }
+
     a:first-of-type{
          background-color: var(--purple-600);
          color: var(--white);
     }
+    a:first-of-type:hover{
+        background-color: var(--purple-800);
+        border: 1px solid var(--purple-600);
+    }
+ 
 
 
     .Hero__bento /*Inspo och hjälp från:https://www.youtube.com/watch?v=v0o1kV-qfVI*/
@@ -293,40 +327,8 @@ h2{
    
     font-weight: 800;
 }
-/*=======MEDIA========*/
 
-@media(max-width: 56em)
-{
-    .Hero{
-  
-    grid-template-columns: 1fr 1;
-    }
-.Hero__bento /*Inspo och hjälp från:https://www.youtube.com/watch?v=v0o1kV-qfVI*/
-{
-display:grid;
-grid-template-columns: 350px 250px;
-grid-template-rows: 250px 250px;
-gap: var(--size-m);
-grid-template-areas: "box2 box1"
-"box2 box3";
-}
-}
-@media(max-width: 42em)
-{
-.Hero{
-  display: grid;
-    grid-template-columns: 1fr;
-    margin-inline: 0px;
 
-.Hero__bento
-{
-display:grid;
-grid-template-columns: 100px 100px 100px;
-
-gap: var(--size-m);
-grid-template-areas: "box2 box1 box3"
-
-}}}
 
 /*---cards--- hämtad från tidigare projekt (pannkakssidan)*/ 
 .event__cards {
@@ -348,8 +350,100 @@ grid-template-areas: "box2 box1 box3"
 
 .event__cards a {
   padding: 1rem;
- background-color: var(--bg-color);
+  background-color: var(--bg-color);
   display: grid;
   border-radius: 6px;
   place-items: center;
+}
+
+.event__banner{
+    background-color: var(--gray-100);
+    padding: var(--size-m);
+}
+
+.event__banner__container{
+  display: grid;
+  justify-content: center;
+  gap: var(--size-xs);
+  
+    h3{
+        font-size: var(--size-m);
+        font-weight: 600;
+    }
+}
+.event__form{
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    align-items: end;
+    font-size: var(--size-s);
+
+    label{
+        font-weight: 600;
+    }
+    select, input{
+        border: 1px solid var(--gray-300);
+        border-radius: var(--size-xs);
+        padding: var(--size-xs);
+    }
+   button{
+    border: 0;
+     background-color: var(--purple-600);
+    padding: var(--size-xs);
+    color: var(--white);
+    border-radius: var(--size-border);
+    padding-inline: var(--size-m);
+    display: flex;
+    justify-self: end;
+   }
+   button:hover{
+    background-color: var(--purple-800);
+    border: 1px solid var(--purple-600);
+
+   }
+} 
+.form__section{
+        display: flex;
+        flex-direction: column;
+        gap:var(--size-xs);
+          
+    }
+   /*=======MEDIA========*/
+
+@media(max-width: 56em)
+{
+    .Hero{
+     grid-template-columns: 1fr 1;
+    }
+
+.Hero__bento /*Inspo och hjälp från:https://www.youtube.com/watch?v=v0o1kV-qfVI*/
+{
+display:grid;
+grid-template-columns: 350px 250px;
+grid-template-rows: 250px 250px;
+gap: var(--size-m);
+grid-template-areas: "box2 box1"
+"box2 box3";
+}
+
+}
+
+@media(max-width: 42em){
+.event__form{
+    grid-template-columns: 1fr;
+}
+.Hero{
+  display: grid;
+    grid-template-columns: 1fr;
+    margin-inline: 0px;
+
+.Hero__bento
+{
+display:grid;
+grid-template-columns: 100px 100px 100px;
+
+gap: var(--size-m);
+grid-template-areas: "box2 box1 box3"
+}
+}
 }
