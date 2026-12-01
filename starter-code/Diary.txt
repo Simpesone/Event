@@ -1,0 +1,40 @@
+Måndag:
+
+Hur jag attackera projektet?
+
+
+börja med en "breakdown se .txt fil"
+skrev upp allt jag såg och försökte räkna ut en attack plan
+började med att kolla igenom befintlig kod för att se vad jag har att jobba med.
+sen börja strukturera upp utifrån min breakdown och exportera svg för att inte kladda ner koden.
+efter det attackera jag naven.
+avslutade med att skapa tag-färg utility för att kunna enkelt skapa dessa "tags"
+
+recap måndag: mycket problem med git då jag inte fick det att fungera, fick hjälp av Peter då lättaste fixen var
+att starta om dator ta bort filen från datorn och tanka ner projektet igen för en "clean start"
+
+Tisdag:
+med navven klar och det mesta strukturerat börja jag attackera HERO
+helt okej nöjd med hur hero kom ut fick hjälp av coding2gos video om bento för att lösa strukturen av bilderna.
+skapade fler segment i html för att kunna strukturera bättre t.ex Hero__Text/Hero__bento
+för att kunna sätta dessa till höger samt vänster
+snodde stylingen från skapa konto samt inverterade andra barnet för att skapa stilen vi ser på 
+"facit".
+
+Gav mig på det jag kallar event__banner
+gick desvärre inte jätte smärtfritt då jag inte kunde klura ut hur jag skulle
+få texten över mina inputs/selects innan jag ställde fråga till gemini hur den hade gett sig på ett liknande problem
+och använde sig istället för flex (försökte använda grid under längre tid) och flex direction column för 
+att skapa columner för dessa istället vilket lossade väldigt mycket.
+fick även likt tidigare skapa fler classer för att kunna styra dessa mer som jag ville.
+
+hann även att påbörja mina cards 
+där jag rakt av snodde koden från min tidigare pannkakssida (både css samt html)
+och översatte dom till min sida 
+samt åtgärdade tag-color då jag använde färg som ej fanns i biblioteket
+
+recap tisdag: inga större problem tycker att det gick bra mer än att jag fastna lite från och till på smågrejer
+
+Onsdag: fokus ligger på att göra klart cards sectionen sedan röra mig vidare till
+"usp-banner" samt footern
+
