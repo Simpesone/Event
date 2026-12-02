@@ -57,5 +57,11 @@ gav upp på overlay med hjärtat för tilfället fokuserar på att få klart str
 sitter fast på att få iconerna vid usp bar att dyka upp innan tänker 
 att jag måste sätta dom i en column innan återkommer till denna för att få in footer innan jag touchar upp allting.
 
+efter några timmars letande av problem med stylingen till
+footern har jag äntligen lyckats lokalisera problemet och fått ihop en 
+footer, problemet låg i att när den formaterade koden försvann
+avslutningstaggen till sectionen vilket gjorde att den inte
+ville läsa raden grid-template-columns av någon anledning 
+hittades genom inspekt tool där det uppstod en varningstriangel
 
 

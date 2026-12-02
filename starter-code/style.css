@@ -185,9 +185,10 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   border: 0;
 }
 .main__nav {
+  padding-inline: 10%;
   display: flex;
   align-items: baseline;
-  justify-self: center;
+  justify-self: space-between;
   font-style: var(--font-poppins);
   font-weight: 500;
   button {
@@ -226,12 +227,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 .nav-links {
   display: flex;
   align-self: baseline;
-  padding-inline: var(--size-xs);
-  padding-top: var(--size-xs);
-  margin: var(--size-s);
-
-  gap: var(--size-s);
-
+  gap: var(--size-xs);
   a {
     font-weight: 650;
     color: var(--gray-600);
@@ -296,7 +292,6 @@ h1 {
   justify-self: center;
   margin-block: var(--size-l);
   gap: var(--size-xs);
-
   .Hero__text {
     max-width: 50ch;
     text-align: start;
@@ -354,7 +349,8 @@ h2 {
 
 .event__banner {
   background-color: var(--gray-100);
-  padding: var(--size-m);
+  padding-block: var(--size-m);
+  padding-inline: 10%;
 }
 h3 {
   font-size: var(--size-m);
@@ -362,7 +358,7 @@ h3 {
 }
 .event__banner__container {
   display: grid;
-  justify-content: center;
+
   gap: var(--size-xs);
 }
 .event__form {
@@ -440,13 +436,18 @@ h3 {
 }
 /*---cards--- hämtad från tidigare projekt (pannkakssidan)*/
 .cards {
+  display: block;
+  justify-self: center;
+  padding-inline: 10%;
+  width: 100%;
+  padding-block-end: var(--size-l);
 }
 .cards__title {
   display: flex;
   justify-content: space-between;
-  padding: var(--size-m);
-  max-width: 80%;
-  margin-inline: auto;
+  padding-block: var(--size-m);
+  margin-inline: 0;
+
   a {
     color: var(--purple-600);
   }
@@ -456,9 +457,9 @@ h3 {
   display: grid;
   font-size: var(--font-size-medium);
   gap: var(--size-s);
-  grid-template-columns: repeat(auto-fit, minmax(min(450px, 100%), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
   justify-self: center;
-  max-width: 70%;
+  max-width: 100%;
   button {
     background: none;
     border: none;
@@ -476,7 +477,7 @@ h3 {
     z-index: 1;
     display: grid;
     width: 100%;
-    height: 200px;
+    height: 150px;
     border-radius: 6px;
     object-fit: cover;
   }
@@ -503,6 +504,7 @@ h3 {
 .usp__bar {
   background-color: var(--mint-50);
   padding: var(--size-xl);
+  padding-inline: 10%;
   width: 100%;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -525,15 +527,65 @@ h3 {
   border-radius: 50%;
   background-color: var(--mint-200);
 }
-.footer__banner {
+/*Footer tog hjälp av https://www.youtube.com/watch?v=5WoQm7tR6EA för att kunna styla*/
+.footer__container {
   background-color: var(--gray-950);
   color: #ffffff;
   padding: var(--size-l);
   display: grid;
-  grid-template-rows: auto;
-  grid-template-columns: 1fr 1fr 1fr 1fr;
-
-  div {
-    flex-direction: column;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  justify-content: center;
+  padding-inline: 10%;
+  h5 {
+    text-transform: uppercase;
+    font-weight: 500;
+    margin-block: var(--size-s);
+    font-size: var(--size-sm);
+  }
+}
+.footer__info {
+  display: flex;
+  align-items: baseline;
+  flex-direction: column;
+  justify-self: center;
+  flex-wrap: wrap;
+  a,
+  p {
+    min-height: 35px;
+    font-weight: 500;
+    color: var(--gray-400);
+    font-size: var(--size-s);
+    max-width: 18ch;
+  }
+}
+.footer__social {
+  max-width: 35ch;
+  p {
+    color: var(--gray-400);
+  }
+}
+.footer__svg__inline {
+  display: inline-flex;
+  align-items: center;
+  h5 {
+    padding: var(--size-s);
+    font-weight: 700;
+  }
+}
+.footer__icon {
+  color: var(--gray-400);
+  margin-inline: var(--size-xs);
+  padding: var(--size-xs);
+  border-radius: 50%;
+  display: inline-flex;
+  border: 1px solid;
+  max-width: 50px;
+  max-height: 50px;
+  justify-content: center;
+  align-items: center;
+  a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
   }
 }
