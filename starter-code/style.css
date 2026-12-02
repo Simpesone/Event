@@ -188,7 +188,6 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   padding-inline: 10%;
   display: flex;
   align-items: baseline;
-  justify-self: space-between;
   font-style: var(--font-poppins);
   font-weight: 500;
   button {
@@ -227,6 +226,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 .nav-links {
   display: flex;
   align-self: baseline;
+  margin-inline: auto;
   gap: var(--size-xs);
   a {
     font-weight: 650;
@@ -457,7 +457,7 @@ h3 {
   display: grid;
   font-size: var(--font-size-medium);
   gap: var(--size-s);
-  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(450px, 100%), 1fr));
   justify-self: center;
   max-width: 100%;
   button {
