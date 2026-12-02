@@ -51,3 +51,11 @@ Onsdag: fokus ligger på att göra klart cards sectionen sedan röra mig vidare 
 fastnar på problemet med margins då inget faller på samma rad återkommer till detta när allt är på platts
 
 -Note to self gör enbart 1st card och jobba på, behöver flera testas gör dessa separerade med info som finishing touch.
+upptäckte sen att min prettier inte är igång därav kod ser kaos ut, återkommer till detta som finnishing touches
+gav upp på overlay med hjärtat för tilfället fokuserar på att få klart strukturen.
+
+sitter fast på att få iconerna vid usp bar att dyka upp innan tänker 
+att jag måste sätta dom i en column innan återkommer till denna för att få in footer innan jag touchar upp allting.
+
+
+
