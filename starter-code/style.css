@@ -222,11 +222,7 @@ a:nth-child(6):hover{
     border: 1px solid var(--purple-600);
 }
 }
-a{
-    font-weight: 650;
-    color: var(--gray-600);
-     margin-inline: 1rem;
-}
+
 .nav-links{
     display: flex;
     align-self: baseline;
@@ -236,7 +232,11 @@ margin: var(--size-s);
 
 gap: var(--size-s);
 
-
+a{
+    font-weight: 650;
+    color: var(--gray-600);
+     margin-inline: 1rem;
+}
 }
 
 input{
@@ -315,6 +315,7 @@ grid-template-rows: 250px 250px;
 gap: var(--size-m);
 grid-template-areas: "box2 box1"
 "box2 box3";}
+max-width: 80%;
 
 img{
     border-radius: 1rem;
@@ -330,46 +331,22 @@ h2{
 
 
 
-/*---cards--- hämtad från tidigare projekt (pannkakssidan)*/ 
-.event__cards {
-  margin: 3rem;
-  display: grid;
-  font-size: var(--font-size-medium);
-  gap: 1rem;
-  grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
 
-  img{
-  display: grid;
-  
-  height: 200px;
-  border-radius: 6px;
-  object-fit: cover;
-  }
-
-}
-
-.event__cards a {
-  padding: 1rem;
-  background-color: var(--bg-color);
-  display: grid;
-  border-radius: 6px;
-  place-items: center;
-}
 
 .event__banner{
     background-color: var(--gray-100);
     padding: var(--size-m);
 }
-
+ h3{
+        font-size: var(--size-m);
+        font-weight: 600;
+    }
 .event__banner__container{
   display: grid;
   justify-content: center;
   gap: var(--size-xs);
   
-    h3{
-        font-size: var(--size-m);
-        font-weight: 600;
-    }
+   
 }
 .event__form{
     display: grid;
@@ -446,4 +423,73 @@ gap: var(--size-m);
 grid-template-areas: "box2 box1 box3"
 }
 }
+}
+/*---cards--- hämtad från tidigare projekt (pannkakssidan)*/ 
+.cards{
+}
+.cards__title{
+    display: flex;
+    justify-content: space-between;
+    padding: var(--size-m);
+    max-width: 80%;
+    margin-inline: auto;
+a{
+    color: var(--purple-600);
+}
+}
+
+.cards__event {
+  
+  display: grid;
+  font-size: var(--font-size-medium);
+  gap: var(--size-s);
+  grid-template-columns: repeat(auto-fit, minmax(min(450px, 100%), 1fr));
+  justify-self: center;
+    max-width: 70%;
+   button{
+    background: none;
+    border: none;
+    height: 50px;
+    width: 50px;
+    color: var(--white);
+   }
+   button:hover{
+    background-color: var(--gray-100);
+   }
+   button:active{
+    color: red;
+   }
+  img{
+    z-index: 1;
+  display: grid;
+  width: 100%;
+  height: 200px;
+  border-radius: 6px;
+  object-fit:cover;
+  }
+.cards__overlay,
+.img{
+    grid-area: 1 / 1;
+}
+.cards__overlay__button{
+    z-index: 2;
+}
+}
+
+.cards__event a {
+    
+  padding: 0;
+  display: grid;
+  border-radius: 6px;
+  place-items: center;
+   border: 2px solid var(--gray-100);
+   box-shadow: 3px 5px 10px 2px var(--gray-300);
+}
+.cards__overlay{
+    
+}
+
+.usp__bar{
+     background-color: var(--mint-50);
+    padding: var(--size-m);
 }

@@ -48,3 +48,6 @@ sätt cards margin-block-start till 0, skapa usp banner, skapa footer, fixa medi
 
 Onsdag: fokus ligger på att göra klart cards sectionen sedan röra mig vidare till
 "usp-banner" samt footern
+fastnar på problemet med margins då inget faller på samma rad återkommer till detta när allt är på platts
+
+-Note to self gör enbart 1st card och jobba på, behöver flera testas gör dessa separerade med info som finishing touch.
