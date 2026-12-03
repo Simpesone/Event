@@ -68,3 +68,17 @@ Torsdag:
 
 tankevurpa när jag designade korten, har stylat mig med hjälp av a taggen istället för att skapa dom som 
 individuella kort vilket skapar problem vid ett interaktivt hjärta
+satt fast vid att flex inte kunde justify self under ett längre tag vid p:last-of-type{} men löste sig med margin istället
+inte jätte nöjd men löste sig
+-ett prokrastinerat problem är också löst då mina deklarationer i tablet media queryn har inte fungerat över huvudtaget
+kollade med background black och insåg att min "tablet query" är fel måttad och tar inte mina argument då den inte utlöser
+min-kravet
+
+heinsight var för ivrig för att dra igång 
+och min breakdown inkluderade ej att göra tablet/phone direkt
+mycket av det hängde med men långbort ifrån allt
+att tänka på till nästa gång är att tänka ett steg till för att
+underlätta och inte behöva för många media querys
+några ok men inte mitt antal 
+
+hinner inte riktigt få med hamburgar meny och nav går att jobba på
