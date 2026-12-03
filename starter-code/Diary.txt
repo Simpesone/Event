@@ -64,4 +64,7 @@ avslutningstaggen till sectionen vilket gjorde att den inte
 ville läsa raden grid-template-columns av någon anledning 
 hittades genom inspekt tool där det uppstod en varningstriangel
 
+Torsdag:
 
+tankevurpa när jag designade korten, har stylat mig med hjälp av a taggen istället för att skapa dom som 
+individuella kort vilket skapar problem vid ett interaktivt hjärta

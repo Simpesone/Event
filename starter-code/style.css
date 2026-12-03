@@ -397,43 +397,7 @@ h3 {
   flex-direction: column;
   gap: var(--size-xs);
 }
-/*=======MEDIA========*/
 
-@media (max-width: 56em) {
-  .Hero {
-    grid-template-columns: 1fr 1;
-  }
-
-  .Hero__bento /*Inspo och hjälp från:https://www.youtube.com/watch?v=v0o1kV-qfVI*/
-  {
-    display: grid;
-    grid-template-columns: 350px 250px;
-    grid-template-rows: 250px 250px;
-    gap: var(--size-m);
-    grid-template-areas:
-      "box2 box1"
-      "box2 box3";
-  }
-}
-
-@media (max-width: 42em) {
-  .event__form {
-    grid-template-columns: 1fr;
-  }
-  .Hero {
-    display: grid;
-    grid-template-columns: 1fr;
-    margin-inline: 0px;
-
-    .Hero__bento {
-      display: grid;
-      grid-template-columns: 100px 100px 100px;
-
-      gap: var(--size-m);
-      grid-template-areas: "box2 box1 box3";
-    }
-  }
-}
 /*---cards--- hämtad från tidigare projekt (pannkakssidan)*/
 .cards {
   display: block;
@@ -457,22 +421,10 @@ h3 {
   display: grid;
   font-size: var(--font-size-medium);
   gap: var(--size-s);
-  grid-template-columns: repeat(auto-fit, minmax(min(450px, 100%), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr));
   justify-self: center;
   max-width: 100%;
-  button {
-    background: none;
-    border: none;
-    height: 50px;
-    width: 50px;
-    color: var(--white);
-  }
-  button:hover {
-    background-color: var(--gray-100);
-  }
-  button:active {
-    color: red;
-  }
+
   img {
     z-index: 1;
     display: grid;
@@ -481,24 +433,41 @@ h3 {
     border-radius: 6px;
     object-fit: cover;
   }
-  .cards__overlay,
-  .img {
-    grid-area: 1 / 1;
+}
+.cards__text {
+  display: flex;
+  flex-wrap: wrap;
+  figcaption {
+    font-weight: 1000;
+    font-size: var(--size-sm);
   }
-  .cards__overlay__button {
-    z-index: 2;
+  p {
   }
 }
-
 .cards__event a {
   padding: 0;
   display: grid;
   border-radius: 6px;
-  place-items: center;
+
   border: 2px solid var(--gray-100);
   box-shadow: 3px 5px 10px 2px var(--gray-300);
 }
 .cards__overlay {
+  display: grid;
+
+  button,
+  img {
+    grid-area: 1 / 1;
+  }
+  button {
+    z-index: 2;
+    background: none;
+    border: none;
+    justify-self: end;
+    align-self: start;
+    padding: var(--size-s);
+    color: var(--white);
+  }
 }
 
 .usp__bar {
@@ -506,9 +475,14 @@ h3 {
   padding: var(--size-xl);
   padding-inline: 10%;
   width: 100%;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  display: flex;
   justify-self: center;
+  justify-content: space-between;
+
+  article {
+    gap: var(--size-m);
+    display: flex;
+  }
   p {
     max-width: 25ch;
   }
@@ -517,15 +491,19 @@ h3 {
     font-size: var(--size-sm);
     font-family: var(--font-inter);
   }
-}
-.usp__svg {
-  display: grid;
-  justify-content: center;
-  align-items: center;
-  width: 100px;
-  height: 100px;
-  border-radius: 50%;
-  background-color: var(--mint-200);
+  .usp__txt {
+    display: grid;
+  }
+
+  .usp__svg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: var(--mint-200);
+  }
 }
 /*Footer tog hjälp av https://www.youtube.com/watch?v=5WoQm7tR6EA för att kunna styla*/
 .footer__container {
@@ -587,5 +565,43 @@ h3 {
     display: flex;
     justify-content: center;
     align-items: center;
+  }
+}
+/*=======MEDIA========*/
+/*tablet*/
+@media (max-width: 56em) {
+  * {
+    padding-inline: 0px;
+    margin-inline: 0px;
+  }
+  .Hero {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .Hero__bento /*Inspo och hjälp från:https://www.youtube.com/watch?v=v0o1kV-qfVI*/
+  {
+  }
+  .event__form {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+/*phone*/
+@media (max-width: 42em) {
+  .event__form {
+    grid-template-columns: 1fr;
+  }
+  .Hero {
+    display: grid;
+    grid-template-columns: 1fr;
+    margin-inline: 0px;
+
+    .Hero__bento {
+      display: grid;
+      grid-template-columns: 100px 100px 100px;
+
+      gap: var(--size-m);
+      grid-template-areas: "box2 box1 box3";
+    }
   }
 }
