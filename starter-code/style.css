@@ -223,7 +223,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   }
 }
 
-.nav-links {
+.nav__links {
   display: flex;
   align-self: baseline;
   margin-inline: auto;
@@ -542,6 +542,13 @@ h3 {
 
 /*==============tablet===========*/
 @media (max-width: 65em) {
+  .main__nav {
+    button,
+    input {
+      display: none;
+    }
+  }
+
   .Hero__text {
     justify-self: center;
   }
@@ -564,28 +571,57 @@ h3 {
       margin-block-end: var(--size-s);
     }
   }
+}
 
+/*==========phone=============*/
+@media (max-width: 52em) {
   .main__nav {
+    display: grid;
+    grid-template-columns: 0.1fr 1fr 1fr;
+    padding-inline: 10px;
+    .nav__links {
+      display: none;
+    }
+
     button,
     input {
       display: none;
     }
   }
-}
 
-/*==========phone=============*/
-@media (max-width: 42em) {
-  .event__form {
-    grid-template-columns: 1fr;
-  }
   .Hero {
     display: grid;
     grid-template-columns: 1fr;
     margin-inline: 0px;
+    justify-content: center;
+    a {
+      display: flex;
+      width: fit-content;
+      margin-block-start: var(--size-s);
+    }
 
     .Hero__bento {
       display: flex;
+      img {
+        max-height: 100px;
+        max-width: 100px;
+      }
     }
+  }
+  .event__form {
+    grid-template-columns: 1fr;
+  }
+  .usp__bar {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--size-s);
+    p {
+      justify-self: center;
+    }
+  }
+  .footer__container {
+    display: flex;
+    flex-direction: column;
   }
 }
 
